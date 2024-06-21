@@ -105,7 +105,11 @@ Com a pasta montada podemos iniciar os testes.
 
 # Testes
 
-Iremos realizar o teste do NFS utilizando a rede WiFi local e serão transferidos arquivos de aproximadamente 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB entre o cliente(Faymerson) e o servidor(Pedro Gabriel). A medição do tempo será feita utilizando o seguinte comando: `time rsync -avh --info=progress2 --stats pastaorigem pastadestino`. Segue abaixo print dos teste:
+Iremos realizar o teste do NFS utilizando a rede WiFi local e serão transferidos arquivos de aproximadamente 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB entre o cliente(Faymerson) e o servidor(Pedro Gabriel). A medição do tempo será feita utilizando o seguinte comando: `time rsync -avh --info=progress2 --stats pastaorigem pastadestino`. 
+
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/2e643f3a-9dc3-4b6c-b99c-7f5da0d634f1)
+
+Segue abaixo print dos teste:
 
 - 1MB
 ![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/c56812f9-b166-41a9-a846-27f791347edd)
