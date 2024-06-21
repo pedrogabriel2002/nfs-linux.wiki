@@ -92,5 +92,37 @@ Desta forma o servidor já está pronto para o uso.
 
 2. Configuraremos o arquivo `fstab` para adicionar o link do servidor NFS feito anteriormente. Perceba que na imagem após o caminho da pasta que criei para ser montada há nfs rw 0 0. Os significados são os seguintes: nfs - Network System File, rw - sistema de arquivos para leitura e escrita, o primeiro 0- Este campo define se o dump do utilitário de backup fará backup do sistema de arquivos. Se definido como o sistema de arquivos "0" ignorado, o sistema de arquivos "1" será copiado e o segundo 0 - o Fsck order informa ao fsck qual ordem verificar os sistemas de arquivos, se definido como "0" o sistema de arquivos será ignorado.
 
-![VirtualBox_poposfaymer_20_06_2024_19_23_01](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/7328fc64-b344-4b62-9ac1-e25d35ddae44)
+![VirtualBox_popfaymer_20_06_2024_20_10_43](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/66153b53-a085-4a81-8ece-803b999c7288)
 
+3. Antes de montar o diretório tenha certeza que está na mesma rede e na mesma faixa de IP do servidor.
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/f9cdb723-dabe-488a-b00a-70ee0cb630ae)
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/edad42a3-900c-4b78-b5f5-692e6d148039)
+
+4. Agora é só montar o diretório com o seguinte comando: `sudo mount ip-do-servidor:/intranet home/nomedousuario/media/intranet`.
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/3106a351-7354-4bd8-bfd6-5f9c9fefe0f8)
+
+Com a pasta montada podemos iniciar os testes.
+
+# Testes
+
+Iremos realizar o teste do NFS utilizando a rede WiFi local e serão transferidos arquivos de aproximadamente 1MB, 10MB, 50MB, 100MB, 1GB, 5GB e 10GB entre o cliente(Faymerson) e o servidor(Pedro Gabriel). A medição do tempo será feita utilizando o seguinte comando: `time rsync -avh --info=progress2 --stats pastaorigem pastadestino`. Segue abaixo print dos teste:
+
+- 1MB
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/c56812f9-b166-41a9-a846-27f791347edd)
+
+- 10MB
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/1a7438bf-b862-44a6-a88f-c122a255fa1f)
+
+- 50MB
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/6e3f59fa-3a2b-42eb-8b72-e090a740573e)
+
+- 100MB
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/795f6470-a1b7-4736-80b5-c99b83a152a9)
+
+- 1GB
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/6f991747-6cc3-43a4-9b87-a867ba2e604c)
+
+- 5GB
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/4ffdb926-1059-4710-b3cb-9007e164072b)
+
+- 10GB
