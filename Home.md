@@ -126,3 +126,19 @@ Iremos realizar o teste do NFS utilizando a rede WiFi local e serão transferido
 ![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/4ffdb926-1059-4710-b3cb-9007e164072b)
 
 - 10GB
+![image](https://github.com/pedrogabriel2002/nfs-linux/assets/71792990/66edf64d-3545-4519-ba09-ff0f72465b1f)
+
+
+A tabela a seguir mostra os resultados de maneira resumida:
+
+| Tamanho do arquivo | Tempo de transferência |  Taxa de transferência |
+|----------|:-------------:|------:|
+| 1MB | 00.09 | 96MB/s |
+| 10MB | 00.13 | 146MB/s |
+| 50MB | 00.56 | 98MB/s |
+| 100MB | 01.66 | 62MB/s |
+| 1GB | 14.74 | 57MB/s |
+| 5GB | 35.61 | 144MB/s |
+| 10GB | 56.76 | 180MB/s |
+
+
