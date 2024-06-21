@@ -34,6 +34,9 @@ Disco: SSD SATA 3 256GB
 Placa de rede: Gigabit
 
 # Instalação e Configuração
+
+Estaremos utilizando máquinas virtuais com o sistema operacional Linux [Pop!_OS](https://pop.system76.com/) para fazer a instalação e configuração do cliente e servidor NFS.
+
 ## Servidor
 
 1. Começaremos baixando e instalando o servidor NFS com o seguinte comando: `sudo apt-get install nfs-kernel-server`.
